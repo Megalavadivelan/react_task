@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "node-modules": "^0.0.1",
+    "react-hook-form": "^7.80.0"
+  },
+  "name": "formreact",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
